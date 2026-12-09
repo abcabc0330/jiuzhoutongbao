@@ -1,0 +1,5 @@
+.git
+.alma-snapshots
+scripts/
+data/
+.assetsignore
