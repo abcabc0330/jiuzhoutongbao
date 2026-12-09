@@ -6,10 +6,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_FILE = path.join(ROOT, 'data', 'posts.json');
 
 const SITE = {
-  name: '九州通报',
-  english: 'JIUZHOU BRIEF',
+  name: '九州通宝',
+  english: 'JIUZHOU TONGBAO',
   origin: 'https://jiuzhoutongbao.com',
-  description: '九州通报是一份中文资讯简报，聚焦城市更新、产业、科技、社区、政策与国际观察。本站内容为演示文本，非真实新闻。',
+  description: '九州通宝是一份中文资讯简报，聚焦城市更新、产业、科技、社区、政策与国际观察。本站内容为演示文本，非真实新闻。',
 };
 
 const CATEGORIES = [
@@ -244,7 +244,7 @@ function homeHtml(posts, briefPosts) {
     </div>
     <div class="cta-grid">
       <div class="cta-block">
-        <h3>关于九州通报</h3>
+        <h3>关于九州通宝</h3>
         <p>${escapeHtml(SITE.description)}</p>
         <a class="text-link" href="/about">阅读关于页 <span aria-hidden="true">→</span></a>
       </div>
@@ -331,13 +331,13 @@ function aboutHtml() {
   </nav>
   <header class="page-head">
     <p class="eyebrow">ABOUT</p>
-    <h1>关于九州通报</h1>
+    <h1>关于九州通宝</h1>
     <p class="lead">${escapeHtml(SITE.description)}</p>
   </header>
   <div class="prose">
     <section aria-labelledby="about-purpose">
       <h2 id="about-purpose">我们做什么</h2>
-      <p>九州通报按栏目整理城市运行、产业、科技、社区、政策与外部市场的话题，用简短的段落说明一件事发生了什么、为什么值得留意，以及下一步该看什么。页面不追逐热点语气，也不堆砌结论。</p>
+      <p>九州通宝按栏目整理城市运行、产业、科技、社区、政策与外部市场的话题，用简短的段落说明一件事发生了什么、为什么值得留意，以及下一步该看什么。页面不追逐热点语气，也不堆砌结论。</p>
     </section>
     <section aria-labelledby="about-boundary">
       <h2 id="about-boundary">内容边界</h2>

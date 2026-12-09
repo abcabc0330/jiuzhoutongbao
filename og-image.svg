@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="九州通报社交分享图">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="九州通宝社交分享图">
   <rect width="1200" height="630" fill="#faf7f2"/>
   <rect x="72" y="72" width="1056" height="486" fill="none" stroke="#1f1c19" stroke-width="2"/>
   <line x1="72" y1="128" x2="1128" y2="128" stroke="#1f1c19" stroke-width="3"/>
-  <text x="112" y="300" fill="#1f1c19" font-family="Noto Serif SC, Songti SC, SimSun, Georgia, serif" font-size="112" letter-spacing="14">九州通报</text>
-  <text x="116" y="360" fill="#6d655d" font-family="Georgia, serif" font-size="30" letter-spacing="12">JIUZHOU BRIEF</text>
+  <text x="112" y="300" fill="#1f1c19" font-family="Noto Serif SC, Songti SC, SimSun, Georgia, serif" font-size="112" letter-spacing="14">九州通宝</text>
+  <text x="116" y="360" fill="#6d655d" font-family="Georgia, serif" font-size="30" letter-spacing="12">JIUZHOU TONGBAO</text>
   <line x1="112" y1="408" x2="1088" y2="408" stroke="#ded6cb" stroke-width="2"/>
   <text x="112" y="468" fill="#4f4841" font-family="Noto Serif SC, Songti SC, SimSun, Georgia, serif" font-size="34">一份克制的中文简报</text>
   <text x="112" y="522" fill="#b7352b" font-family="Noto Serif SC, Songti SC, SimSun, Georgia, serif" font-size="24">本站演示内容，非真实新闻</text>
