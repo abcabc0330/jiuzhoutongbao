@@ -34,7 +34,7 @@ function escapeHtml(value) {
 }
 
 function urlFor(urlPath) {
-  const clean = urlPath === '/' ? '' : urlPath.replace(/^\/+/, '');
+  const clean = (urlPath === '/' ? '' : urlPath.replace(/^\/+/, '')).replace(/\.html$/, '');
   return clean ? `${SITE.origin}/${clean}` : `${SITE.origin}/`;
 }
 
@@ -51,11 +51,11 @@ function shortDate(isoDate) {
 }
 
 function postUrl(post) {
-  return `/posts/${post.id}.html`;
+  return `/posts/${post.id}`;
 }
 
 function categoryUrl(category) {
-  return `/category/${category.slug}.html`;
+  return `/category/${category.slug}`;
 }
 
 function validate(posts) {
@@ -153,9 +153,9 @@ ${main}
       <nav class="footer-nav" aria-label="站点信息">
         <p class="footer-label">站点信息</p>
         <ul>
-          <li><a href="/about.html">关于本站</a></li>
-          <li><a href="/about.html#subscribe">订阅说明</a></li>
-          <li><a href="/privacy.html">隐私说明</a></li>
+          <li><a href="/about">关于本站</a></li>
+          <li><a href="/about#subscribe">订阅说明</a></li>
+          <li><a href="/privacy">隐私说明</a></li>
           <li><a href="/sitemap.xml">站点地图</a></li>
         </ul>
       </nav>
@@ -246,12 +246,12 @@ function homeHtml(posts, briefPosts) {
       <div class="cta-block">
         <h3>关于九州通报</h3>
         <p>${escapeHtml(SITE.description)}</p>
-        <a class="text-link" href="/about.html">阅读关于页 <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="/about">阅读关于页 <span aria-hidden="true">→</span></a>
       </div>
       <div class="cta-block">
         <h3>订阅更新</h3>
         <p>演示阶段不收集邮箱地址。了解订阅方式与我们如何处理读者信息，请阅读订阅与隐私说明。</p>
-        <a class="text-link" href="/about.html#subscribe">查看订阅说明 <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="/about#subscribe">查看订阅说明 <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>`;
